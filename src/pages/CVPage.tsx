@@ -338,7 +338,7 @@ const CVContent = () => {
       <div className="sticky top-16 z-40 bg-background/80 backdrop-blur border-b border-border">
         <div className="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
           <Link
-            to="/my-portfolio/"
+            to="/"
             className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
           >
             <ArrowLeft className="h-4 w-4" /> {t.nav.home}
