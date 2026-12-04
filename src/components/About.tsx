@@ -55,7 +55,7 @@ export const About = () => {
               <div className="text-center">
                 <div className="w-[400px] h-[400px] mx-auto mb-0 from-primary to-accent flex items-center justify-center overflow-hidden ">
                   <img
-                    src="me1.png"
+                    src={`${import.meta.env.BASE_URL}me1.png`}
                     alt="Profil"
                     className="w-full h-full object-contain mb-4"
                   />
