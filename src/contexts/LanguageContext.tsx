@@ -99,9 +99,9 @@ const translations = {
     cv: {
       pageTitle: "Curriculum Vitae",
       download: "Télécharger PDF",
-      role: "Architecte Backend · SaaS · Automatisation",
+      role: "Backend & AI Engineer · SaaS · Agents LLM",
       tagline:
-        "Je construis des infrastructures backend conçues pour la croissance — sécurité des données, optimisation des coûts serveur, architecture modulaire.",
+        "Je conçois des backends SaaS, des APIs REST et des produits propulsés par l'IA — architecture modulaire, sécurité par défaut, infrastructure qui reste économique en grandissant.",
       experience: "Expérience",
       projects: "Projets clés",
       education: "Formation",
@@ -118,6 +118,9 @@ const translations = {
       fluent: "Courant",
       technical: "Technique",
       native: "Langue maternelle",
+      ai: "IA & LLM",
+      aiEngineering: "AI Engineering",
+      cofounder: "Co-fondateur & CEO",
     },
   },
 
@@ -210,9 +213,9 @@ const translations = {
     cv: {
       pageTitle: "Resume",
       download: "Download PDF",
-      role: "Backend Architect · SaaS · Automation",
+      role: "Backend & AI Engineer · SaaS · LLM agents",
       tagline:
-        "I build backend infrastructures designed for growth — data security, server cost optimization, modular architecture.",
+        "I design SaaS backends, REST APIs and AI-powered products — modular architecture, security by default, infrastructure that stays cheap as it grows.",
       experience: "Experience",
       projects: "Key Projects",
       education: "Education",
@@ -229,6 +232,9 @@ const translations = {
       fluent: "Fluent",
       technical: "Technical",
       native: "Mother tongue",
+      ai: "AI & LLM",
+      aiEngineering: "AI Engineering",
+      cofounder: "Co-founder & CEO",
     },
   },
 
@@ -311,7 +317,7 @@ const translations = {
     cv: {
       pageTitle: "CV",
       download: "Tó PDF",
-      role: "Backend Architect · SaaS · Automation",
+      role: "Backend & AI Engineer · SaaS · LLM",
       tagline: "Mí nɔ̀ hɛn backend tɔn lɛ wɛ dɛ kplɛ scalable.",
       experience: "Expérience",
       projects: "Projets",
@@ -329,6 +335,9 @@ const translations = {
       fluent: "Courant",
       technical: "Technique",
       native: "Gbé dɔ",
+      ai: "IA & LLM",
+      aiEngineering: "AI Engineering",
+      cofounder: "Co-fondateur & CEO",
     },
   },
 
@@ -414,9 +423,9 @@ const translations = {
     cv: {
       pageTitle: "Curriculum Vitae",
       download: "Descargar PDF",
-      role: "Arquitecto Backend · SaaS · Automatización",
+      role: "Backend & AI Engineer · SaaS · Agentes LLM",
       tagline:
-        "Construyo infraestructuras backend diseñadas para el crecimiento.",
+        "Diseño backends SaaS, APIs REST y productos impulsados por IA — arquitectura modular, seguridad por defecto, infraestructura que sigue siendo económica al crecer.",
       experience: "Experiencia",
       projects: "Proyectos clave",
       education: "Formación",
@@ -433,6 +442,9 @@ const translations = {
       fluent: "Fluido",
       technical: "Técnico",
       native: "Lengua materna",
+      ai: "IA & LLM",
+      aiEngineering: "AI Engineering",
+      cofounder: "Cofundador y CEO",
     },
   },
 
@@ -521,8 +533,9 @@ const translations = {
     cv: {
       pageTitle: "Lebenslauf",
       download: "PDF herunterladen",
-      role: "Backend-Architekt · SaaS · Automatisierung",
-      tagline: "Ich baue Backend-Infrastrukturen für Wachstum.",
+      role: "Backend & AI Engineer · SaaS · LLM-Agenten",
+      tagline:
+        "Ich entwickle SaaS-Backends, REST-APIs und KI-gestützte Produkte — modulare Architektur, Sicherheit by default, Infrastruktur, die beim Wachsen günstig bleibt.",
       experience: "Erfahrung",
       projects: "Wichtige Projekte",
       education: "Ausbildung",
@@ -539,6 +552,9 @@ const translations = {
       fluent: "Fließend",
       technical: "Fachlich",
       native: "Muttersprache",
+      ai: "KI & LLM",
+      aiEngineering: "AI Engineering",
+      cofounder: "Mitgründer & CEO",
     },
   },
 
@@ -621,7 +637,7 @@ const translations = {
     cv: {
       pageTitle: "CV",
       download: "Gba PDF",
-      role: "Ayáwò Backend · SaaS · Adaṣiṣẹ",
+      role: "Backend & AI Engineer · SaaS · LLM",
       tagline: "Mo kọ́ àwọn ẹ̀rọ backend fún ìdàgbàsókè.",
       experience: "Iriri",
       projects: "Àwọn iṣẹ́ pàtàkì",
@@ -639,6 +655,9 @@ const translations = {
       fluent: "Gíga",
       technical: "Ìmọ̀-ẹrọ",
       native: "Èdè ìbí",
+      ai: "AI & LLM",
+      aiEngineering: "AI Engineering",
+      cofounder: "Co-founder & CEO",
     },
   },
 };
