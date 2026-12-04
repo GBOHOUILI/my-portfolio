@@ -135,7 +135,7 @@ export const Navigation = () => {
                 </Button>
               </Link>
             ) : (
-              <Link to="/my-portfolio">
+              <Link to="/">
                 <Button
                   variant="ghost"
                   size="sm"
@@ -251,7 +251,7 @@ export const Navigation = () => {
                 </motion.button>
               ))}
               <Link
-                to="/my-portfolio/cv"
+                to="/cv"
                 className="flex items-center gap-2 text-base font-medium text-primary mt-2"
               >
                 <FileText className="h-4 w-4" /> {t.nav.cv}
