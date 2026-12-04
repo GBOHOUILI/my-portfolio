@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { ArrowDown, Download, Github, Mail, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const AnimatedBackground = () => {
   const canvasRef = useRef(null);
@@ -181,9 +182,9 @@ export const Hero = () => {
                   className="border-primary/30 hover:border-primary/60 transition-all"
                   asChild
                 >
-                  <a href="/my-portfolio/cv">
+                  <Link to="/cv">
                     <ExternalLink className="mr-2 h-4 w-4" /> {t.hero.viewCV}
-                  </a>
+                  </Link>
                 </Button>
               </motion.div>
 
