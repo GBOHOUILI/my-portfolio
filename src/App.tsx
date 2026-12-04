@@ -9,20 +9,28 @@ import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
 
-const App = () => (
+export const ROUTER_BASENAME = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+// Router-agnostic shell: wrapped by BrowserRouter in the browser and by
+// StaticRouter at build time (src/entry-server.tsx) for prerendering.
+export const AppShell = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-        <Routes>
-          <Route path="/" element={<Index />} />
-          <Route path="/cv" element={<CVPage />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Index />} />
+        <Route path="/cv" element={<CVPage />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
     </TooltipProvider>
   </QueryClientProvider>
+);
+
+const App = () => (
+  <BrowserRouter basename={ROUTER_BASENAME}>
+    <AppShell />
+  </BrowserRouter>
 );
 
 export default App;
