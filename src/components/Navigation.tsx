@@ -85,7 +85,7 @@ export const Navigation = () => {
           <div className="min-w-[80px] max-w-[100px]">
             <motion.img
               key={theme}
-              src={theme === "dark" ? "logo.png" : "logo2.png"}
+              src={`${import.meta.env.BASE_URL}${theme === "dark" ? "logo.png" : "logo2.png"}`}
               alt="Logo"
               className="object-contain"
               initial={{ opacity: 0 }}
